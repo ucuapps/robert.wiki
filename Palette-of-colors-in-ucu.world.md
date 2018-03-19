@@ -24,9 +24,9 @@ Locker
 * ![#000000](https://placehold.it/15/000000/000000?text=+) `#000000`
 <br/>
 
->>> Soft armchair
+Soft armchair
 * ![#616161](https://placehold.it/15/616161/000000?text=+) `#616161 legs`
-* ![#520077](https://placehold.it/15/520077/000000?text=+) `#520077`
+* ![#450064](https://placehold.it/15/450064/000000?text=+) `#450064`
 * ![#FFCD40](https://placehold.it/15/FFCD40/000000?text=+) `#FFCD40`
 * ![#004A00](https://placehold.it/15/004A00/000000?text=+) `#004A00`
 * ![#FF6B0A](https://placehold.it/15/FF6B0A/000000?text=+) `#FF6B0A`
@@ -64,5 +64,4 @@ Dump
 * ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7`
 * ![#272727](https://placehold.it/15/272727/000000?text=+) `#272727`
 <br/>
-
 
