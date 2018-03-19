@@ -3,34 +3,66 @@ Letters
 * ![#8BC751](https://placehold.it/15/8BC751/000000?text=+) `#8BC751`
 <br/>
 
->>>Tables
-* ![#FFA521](https://placehold.it/15/f03c15/000000?text=+) `#FFA521`
+Rectangular tables
+* ![#E9E9E9](https://placehold.it/15/E9E9E9/000000?text=+) `#E9E9E9`
+* ![#616161](https://placehold.it/15/616161/000000?text=+) `#616161`
 <br/>
 
->>>Locker
-* ![#FFA521](https://placehold.it/15/f03c15/000000?text=+) `#FFA521`
+Trapezoid table
+* ![#E9E9E9](https://placehold.it/15/E9E9E9/000000?text=+) `#E9E9E9 upper part`
+* ![#7A7A7A](https://placehold.it/15/7A7A7A/000000?text=+) `#7A7A7A legs`
+* ![#999999](https://placehold.it/15/999999/000000?text=+) `#999999 small details above wheels`
+<br/>
+
+Locker
+* ![#E9E9E9](https://placehold.it/15/E9E9E9/000000?text=+) `#E9E9E9`
+* ![#8A8A8A](https://placehold.it/15/8A8A8A/000000?text=+) `#8A8A8A handles`
+* ![#BEBEBE](https://placehold.it/15/BEBEBE/000000?text=+) `#BEBEBE wheels`
 <br/>
 
 >>> Bookcase
-* ![#FFA521](https://placehold.it/15/f03c15/000000?text=+) `#FFA521`
+* ![#000000](https://placehold.it/15/000000/000000?text=+) `#000000`
 <br/>
 
->>>Soft armchair
-* ![#004A00](https://placehold.it/15/004A00/000000?text=+) `#004A00`
+>>> Soft armchair
+* ![#616161](https://placehold.it/15/616161/000000?text=+) `#616161 legs`
+* ![#520077](https://placehold.it/15/520077/000000?text=+) `#520077`
 * ![#FFCD40](https://placehold.it/15/FFCD40/000000?text=+) `#FFCD40`
 * ![#004A00](https://placehold.it/15/004A00/000000?text=+) `#004A00`
+* ![#FF6B0A](https://placehold.it/15/FF6B0A/000000?text=+) `#FF6B0A`
 <br/>
 
 Puffy
+* ![#616161](https://placehold.it/15/616161/000000?text=+) `#616161 legs`
 * ![#F6A600](https://placehold.it/15/F6A600/000000?text=+) `#F6A600`
 <br/>
 
->>> Lectorium chair
-* ![#FFA521](https://placehold.it/15/f03c15/000000?text=+) `#FFA521`
+Lectorium chair
+* ![#FF6B0A](https://placehold.it/15/FF6B0A/000000?text=+) `#FF6B0A`
+* ![#9B9B9B](https://placehold.it/15/9B9B9B/000000?text=+) `#9B9B9B legs`
+* ![#CF770D](https://placehold.it/15/CF770D/000000?text=+) `#CF770D wooden`
+* ![#353535](https://placehold.it/15/353535/000000?text=+) `#353535 small details`
 <br/>
 
->>> Classroom chair
-* ![#FFA521](https://placehold.it/15/f03c15/000000?text=+) `#FFA521`
+Classroom chair
+* ![#8BE770](https://placehold.it/15/8BE770/000000?text=+) `#8BE770 soft parts`
+* ![#A0A0A0](https://placehold.it/15/A0A0A0/000000?text=+) `#A0A0A0 legs`
+* ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7 base`
+<br/>
+
+Fire resque box
+* ![#8F660B](https://placehold.it/15/8F660B/000000?text=+) `#8F660B wooden base`
+* ![#E7583B](https://placehold.it/15/E7583B/000000?text=+) `#E7583B firefight`
+* ![#B8B8B8](https://placehold.it/15/B8B8B8/000000?text=+) `#B8B8B8 mated glass`
+<br/>
+
+Screen
+* ![#191919](https://placehold.it/15/191919/000000?text=+) `#191919`
+<br/>
+
+Dump
+* ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7`
+* ![#272727](https://placehold.it/15/272727/000000?text=+) `#272727`
 <br/>
 
 
