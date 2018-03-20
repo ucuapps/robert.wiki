@@ -10,7 +10,7 @@ Rectangular tables
 
 Trapezoid table
 * ![#E9E9E9](https://placehold.it/15/E9E9E9/000000?text=+) `#E9E9E9 upper part`
-* ![#7A7A7A](https://placehold.it/15/7A7A7A/000000?text=+) `#7A7A7A legs`
+* ![#616161](https://placehold.it/15/616161/000000?text=+) `#616161 legs`
 * ![#BEBEBE](https://placehold.it/15/BEBEBE/000000?text=+) `#BEBEBE small details above wheels`
 <br/>
 
@@ -65,4 +65,3 @@ Dump
 * ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7`
 * ![#272727](https://placehold.it/15/272727/000000?text=+) `#272727`
 <br/>
-
