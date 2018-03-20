@@ -35,7 +35,7 @@ Soft armchair
 Puffy
 * ![#616161](https://placehold.it/15/616161/000000?text=+) `#616161 legs`
 * ![#F6A600](https://placehold.it/15/F6A600/000000?text=+) `#F6A600`
-* ![#F6A600](https://placehold.it/15/F6A600/000000?text=+) `#F6A600`
+* ![#004A00](https://placehold.it/15/004A00/000000?text=+) `#004A00`
 <br/>
 
 Lectorium chair
