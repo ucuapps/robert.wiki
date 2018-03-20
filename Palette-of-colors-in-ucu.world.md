@@ -39,7 +39,7 @@ Puffy
 <br/>
 
 Lectorium chair
-* ![#FF6B0A](https://placehold.it/15/FF6B0A/000000?text=+) `#FF6B0A`
+* ![#F7941E](https://placehold.it/15/#F7941E/000000?text=+) `#F7941E`
 * ![#9B9B9B](https://placehold.it/15/9B9B9B/000000?text=+) `#9B9B9B legs`
 * ![#FFAE3C](https://placehold.it/15/CF770D/000000?text=+) `#FFAE3C wooden`
 * ![#353535](https://placehold.it/15/353535/000000?text=+) `#353535 small details`
