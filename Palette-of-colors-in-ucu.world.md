@@ -46,7 +46,7 @@ Lectorium chair
 <br/>
 
 Classroom chair
-* ![#8BE770](https://placehold.it/15/8BE770/000000?text=+) `#8BE770 soft parts`
+* ![#8BC751](https://placehold.it/15/8BC751/000000?text=+) `#8BC751 soft parts`
 * ![#A0A0A0](https://placehold.it/15/A0A0A0/000000?text=+) `#A0A0A0 legs`
 * ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7 base`
 <br/>
