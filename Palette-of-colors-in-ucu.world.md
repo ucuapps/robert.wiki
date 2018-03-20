@@ -11,7 +11,7 @@ Rectangular tables
 Trapezoid table
 * ![#E9E9E9](https://placehold.it/15/E9E9E9/000000?text=+) `#E9E9E9 upper part`
 * ![#7A7A7A](https://placehold.it/15/7A7A7A/000000?text=+) `#7A7A7A legs`
-* ![#999999](https://placehold.it/15/999999/000000?text=+) `#999999 small details above wheels`
+* ![#BEBEBE](https://placehold.it/15/BEBEBE/000000?text=+) `#BEBEBE small details above wheels`
 <br/>
 
 Locker
