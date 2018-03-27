@@ -11,6 +11,12 @@ Board
 * ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7 base`
 <br/>
 
+Boerd Stand
+* ![#616161](https://placehold.it/15/616161/000000?text=+) `#616161 metal`
+* ![#999999](https://placehold.it/15/999999/000000?text=+) `#999999 frame`
+* ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7 base`
+<br/>
+
 Rectangular tables
 * ![#E9E9E9](https://placehold.it/15/E9E9E9/000000?text=+) `#E9E9E9`
 * ![#616161](https://placehold.it/15/616161/000000?text=+) `#616161`
