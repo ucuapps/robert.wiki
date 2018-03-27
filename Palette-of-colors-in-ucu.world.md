@@ -5,10 +5,10 @@ Letters
 
 Board
 * ![#7E7E7E](https://placehold.it/15/7E7E7E/000000?text=+) `#7E7E7E`
-* ![#3B4DE7](https://placehold.it/15/3B4DE7/000000?text=+) `#3B4DE7`
-* ![#BA3FE7](https://placehold.it/15/BA3FE7/000000?text=+) `#BA3FE7`
-* ![#999999](https://placehold.it/15/999999/000000?text=+) `#999999`
-* ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7`
+* ![#3B4DE7](https://placehold.it/15/3B4DE7/000000?text=+) `#3B4DE7 marker`
+* ![#BA3FE7](https://placehold.it/15/BA3FE7/000000?text=+) `#BA3FE7 marker`
+* ![#999999](https://placehold.it/15/999999/000000?text=+) `#999999 frame`
+* ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7 base`
 <br/>
 
 Rectangular tables
