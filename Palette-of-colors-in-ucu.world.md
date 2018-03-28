@@ -59,11 +59,18 @@ Lectorium chair
 * ![#353535](https://placehold.it/15/353535/000000?text=+) `#353535 small details`
 <br/>
 
-Classroom chair
+Classroom chair (green)
 * ![#8BC751](https://placehold.it/15/8BC751/000000?text=+) `#8BC751 soft parts`
 * ![#A0A0A0](https://placehold.it/15/A0A0A0/000000?text=+) `#A0A0A0 legs`
 * ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7 base`
 <br/>
+
+Classroom chair (grey)
+* ![#7F7F7F](https://placehold.it/15/8BC751/000000?text=+) `#7F7F7F soft parts`
+* ![#A0A0A0](https://placehold.it/15/A0A0A0/000000?text=+) `#A0A0A0 legs`
+* ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7 base`
+<br/>
+
 
 Fire resque box
 * ![#8F660B](https://placehold.it/15/8F660B/000000?text=+) `#8F660B wooden base`
