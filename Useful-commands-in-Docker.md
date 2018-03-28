@@ -15,3 +15,6 @@
 
 * Remove container, if it exists in the system <br>
 `docker rm container_name`
+
+* Discard uncommitted changes<br>
+`git reset --hard`
