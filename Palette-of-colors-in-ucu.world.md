@@ -66,7 +66,7 @@ Classroom chair (green)
 <br/>
 
 Classroom chair (grey)
-* ![#7F7F7F](https://placehold.it/15/8BC751/000000?text=+) `#7F7F7F soft parts`
+* ![#7F7F7F](https://placehold.it/15/7F7F7F/000000?text=+) `#7F7F7F soft parts`
 * ![#A0A0A0](https://placehold.it/15/A0A0A0/000000?text=+) `#A0A0A0 legs`
 * ![#E7E7E7](https://placehold.it/15/E7E7E7/000000?text=+) `#E7E7E7 base`
 <br/>
