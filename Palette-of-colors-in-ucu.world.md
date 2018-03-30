@@ -59,6 +59,13 @@ Lectorium chair
 * ![#353535](https://placehold.it/15/353535/000000?text=+) `#353535 small details`
 <br/>
 
+Lectorium chair grey
+* ![#727272](https://placehold.it/15/727272/000000?text=+) `#727272`
+* ![#9B9B9B](https://placehold.it/15/9B9B9B/000000?text=+) `#9B9B9B legs`
+* ![#FFAE3C](https://placehold.it/15/CF770D/000000?text=+) `#FFAE3C wooden`
+* ![#353535](https://placehold.it/15/353535/000000?text=+) `#353535 small details`
+<br/>
+
 Classroom chair (green)
 * ![#8BC751](https://placehold.it/15/8BC751/000000?text=+) `#8BC751 soft parts`
 * ![#A0A0A0](https://placehold.it/15/A0A0A0/000000?text=+) `#A0A0A0 legs`
